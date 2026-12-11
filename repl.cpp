@@ -1,4 +1,5 @@
 #include <iostream>
+#include <print>
 #include <string>
 
 #include "repl.hpp"
@@ -8,9 +9,11 @@ void start_repl() {
     std::cout << "$ ";
 
     while(std::getline(std::cin, cmd)) {
-        if(cmd == "exit") {
+        if(cmd == "exit()") {
+            std::println("Exited the -- Pilot's REPL -- command");
             break;
         }
-        std::cout << "You typed:" << cmd << "\n$ ";
+        std::println("Command '{}' not found.", cmd);
+        std::print("$ ");
     }
 }
