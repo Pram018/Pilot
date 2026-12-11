@@ -1,0 +1,18 @@
+# Build output
+build/
+
+# clangd
+.cache/
+compile_commands.json
+
+# VSCodium
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# User-specific CMake presets
+CMakeUserPresets.json
+
+# OS junk
+.DS_Store
