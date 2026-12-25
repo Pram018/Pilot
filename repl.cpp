@@ -1,19 +1,24 @@
-#include <iostream>
-#include <print>
-#include <string>
-
 #include "repl.hpp"
 
-void start_repl() {
-    std::string cmd;
-    std::cout << "$ ";
+#include <iostream>
+#include <string>
 
-    while(std::getline(std::cin, cmd)) {
-        if(cmd == "exit()") {
-            std::println("Exited the -- Pilot's REPL -- command");
-            break;
+namespace REPL {
+    void n_StartRepl() {
+        std::cout << "Pilot v1.0 — Type 'help' for commands, 'exit' or 'quit' to quit.\n";
+        std::cout << "$ ";
+
+        std::string cmd; 
+        while(std::getline(std::cin, cmd)) {
+
+            if(cmd == "exit" || cmd == "quit") {
+                std::cout << "Exited the Pilot's REPL.\n";
+                break;
+            } else {
+                std::cerr << "Inavlid argument — Type 'help' for commands\n";
+            }
+            std::cout << "$ "; 
         }
-        std::println("Command '{}' not found.", cmd);
-        std::print("$ ");
+
     }
-}
+};

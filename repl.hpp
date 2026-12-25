@@ -1,3 +1,6 @@
 #pragma once
 
-void start_repl();
+namespace REPL {
+    void n_StartRepl();
+    // void n_SaveHistory();
+};

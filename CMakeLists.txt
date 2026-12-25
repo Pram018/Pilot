@@ -8,5 +8,6 @@ set(CMKAE_EXPORT_COMPILE_COMMANDS ON)
 
 add_executable(${PROJECT_NAME}
     main.cpp
+    input_file.cpp
     repl.cpp
 )
